@@ -236,7 +236,7 @@ MIT License. You may use, copy, modify and distribute this project, including in
 ```
 MIT License
 
-Copyright (c) [year] [your name]
+Copyright (c) 2026 eugeniy3339
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
